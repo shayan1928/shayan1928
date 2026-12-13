@@ -41,3 +41,8 @@ I also work across visual design and technical writing, including research-focus
 ---
 
 <sub>Selected repositories showcase products. Some implementation source code is intentionally kept private.</sub>
+
+
+## Portfolio
+
+[Explore my portfolio](https://shayan1928.github.io/shayanAI/) · [مشاهدهٔ پرتفولیوی شخصی](https://shayan1928.github.io/shayanAI/)
