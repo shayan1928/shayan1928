@@ -31,10 +31,13 @@ I also work across visual design and technical writing, including research-focus
 | [Dokan](https://github.com/shayan1928/dokan) | Persian product catalog and merchant workflows |
 | [AI Channel Assistant](https://github.com/shayan1928/ad-hoshmand-bot) | Telegram content assistant and publishing workflows |
 | [Telegram Exchange Bot](https://github.com/shayan1928/telegram-exchange-bot) | Telegram channel collaboration workflows |
+| [MockShelf](https://github.com/shayan1928/MockShelf) | Chrome and Edge extension that records UI interactions and generates sample JSON for frontend tests |
 
 ## فارسی
 
 بنیان‌گذار و توسعه‌دهندهٔ اصلی آیتاز هستم. روی طراحی محصول، ساخت پلتفرم‌های وب، ربات‌های تلگرام و اتوماسیون کاربردی کار می‌کنم و در کنار توسعهٔ نرم‌افزار، در طراحی بصری و نگارش فنی و مقاله‌های پژوهش‌محور هم فعالیت دارم.
+
+برای تست رابط کاربری، افزونهٔ [ماک‌شلف](https://github.com/shayan1928/MockShelf) را برای کروم و اج ساختم. این افزونه ساختار صفحه و تعامل‌ها را به تفکیک سایت ذخیره می‌کند و از پاسخ‌های JSON نمونه‌هایی با داده‌های ساختگی می‌سازد.
 
 [وب‌سایت آیتاز](https://aitaz.ir/) · [تلگرام](https://t.me/Shayan_Top) · مشهد، وکیل‌آباد
 
